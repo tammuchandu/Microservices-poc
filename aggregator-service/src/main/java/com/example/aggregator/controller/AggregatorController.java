@@ -30,6 +30,7 @@ public class AggregatorController {
         this.productServiceUrl = productServiceUrl;
         this.orderServiceUrl = orderServiceUrl;
     }
+    /* change 1*/
 
     @GetMapping("/summary/{userId}")
     public Map<String, Object> getSummary(@PathVariable Long userId) {
